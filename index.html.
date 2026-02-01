@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Джинн Кликер</title>
+    <style>
+        body { background: #1a1a2e; color: gold; text-align: center; font-family: sans-serif; margin-top: 50px; }
+        #lamp { font-size: 120px; cursor: pointer; user-select: none; }
+        #lamp:active { transform: scale(0.9); }
+        #score { font-size: 50px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div id="score">0</div>
+    <div id="lamp" onclick="tap()">🪔</div>
+    <script>
+        let count = 0;
+        function tap() {
+            count++;
+            document.getElementById('score').innerText = count;
+        }
+    </script>
+</body>
+</html>
